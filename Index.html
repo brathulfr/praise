@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Get CMFI Praise</title>
+<style>
+  body { margin:0; font-family:system-ui,sans-serif; background:#fff; color:#111; text-align:center; padding:48px 20px; }
+  h1 { margin:0 0 8px; }
+  a { display:block; max-width:320px; margin:16px auto; padding:16px; border-radius:12px; background:#111; color:#fff; text-decoration:none; font-size:18px; }
+</style>
+</head>
+<body>
+<h1>CMFI Praise</h1>
+<p>All our songs and hymns in your pocket.</p>
+<a id="android" href="https://play.google.com/store/apps/details?id=org.cmfi.cmfipraise">Get it on Google Play</a>
+<a id="ios" href="https://apps.apple.com/app/id6744709222">Download on the App Store</a>
+<script>
+  // Send phones straight to their store; other devices see both buttons.
+  var ua = navigator.userAgent;
+  var isAndroid = /Android/i.test(ua);
+  // Newer iPads identify as "Macintosh" but have a touch screen.
+  var isApple = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  var target = isAndroid ? 'android' : isApple ? 'ios' : null;
+  if (target) window.location.href = document.getElementById(target).href;
+</script>
+</body>
+</html>
